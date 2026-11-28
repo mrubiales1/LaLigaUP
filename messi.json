@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "type": "messi",
+  "video": {
+    "id": "jgxOCbb0ozU",
+    "title": "Los MEJORES JUGADORES para la JORNADA 14 de LA LIGA FANTASY 26/27",
+    "url": "https://www.youtube.com/watch?v=jgxOCbb0ozU",
+    "publishedAt": "2026-11-26T14:48:41+00:00",
+    "updatedAt": "2026-11-27T07:53:40+00:00",
+    "thumbnailUrl": "https://i.ytimg.com/vi/jgxOCbb0ozU/hqdefault.jpg"
+  },
+  "generatedAt": "2026-11-28T16:22:19.266Z",
+  "matchday": 14,
+  "summary": "Análisis y recomendaciones del once ideal 'Alineación Messi' para la Jornada 14 de LaLiga Fantasy, destacando opciones clave por posición y el contexto intersemanal de competiciones europeas y Copa del Rey.",
+  "sections": [
+    {
+      "id": "porteros",
+      "title": "Portería",
+      "subtitle": "Opciones bajo palos para la jornada 14",
+      "category": "porteros",
+      "minBudgetMillions": -1,
+      "maxBudgetMillions": -1,
+      "players": [
+        {
+          "name": "Péter Gulácsi",
+          "team": "Villarreal",
+          "rationale": "Elegido para la portería confiando en la solidez defensiva que busca el equipo a domicilio.",
+          "recommendation": "Alinear como titular",
+          "timestampSeconds": 177
+        }
+      ],
+      "notes": [
+        {
+          "text": "Los equipos afrontan una jornada importante sin rotaciones masivas previstas en portería pese al desgaste europeo.",
+          "timestampSeconds": 75
+        }
+      ]
+    },
+    {
+      "id": "defensas",
+      "title": "Defensa",
+      "subtitle": "Apuestas defensivas rentables y con minutos asegurados",
+      "category": "defensas",
+      "minBudgetMillions": -1,
+      "maxBudgetMillions": -1,
+      "players": [
+        {
+          "name": "Logan Costa",
+          "team": "Villarreal",
+          "rationale": "Viene con buen ritmo tras competición europea y se espera solvencia atrás frente al Celta.",
+          "recommendation": "Alinear",
+          "timestampSeconds": 188
+        },
+        {
+          "name": "Marc Santos",
+          "team": "Elche",
+          "rationale": "Ocupa el lateral izquierdo tras la lesión de Manu Sánchez y representa una opción económica y alineable.",
+          "recommendation": "Alinear / Fichar como parche rentable",
+          "timestampSeconds": 201
+        },
+        {
+          "name": "Héctor Fort",
+          "team": "Barcelona",
+          "rationale": "Oportunidad en el lateral ante las bajas defensivas del equipo para sumar en un choque propicio.",
+          "recommendation": "Alinear",
+          "timestampSeconds": 218
+        }
+      ],
+      "notes": [
+        {
+          "text": "Semana propicia para especular y buscar beneficios económicos con defensas revalorizados.",
+          "timestampSeconds": 56
+        }
+      ]
+    },
+    {
+      "id": "centrocampistas",
+      "title": "Centro del campo",
+      "subtitle": "Creatividad, regularidad y candidatos a capitanía",
+      "category": "centrocampistas",
+      "minBudgetMillions": -1,
+      "maxBudgetMillions": -1,
+      "players": [
+        {
+          "name": "Dani Olmo",
+          "team": "Barcelona",
+          "rationale": "Jugador diferencial con gran capacidad para generar goles y asistencias fuera de casa.",
+          "recommendation": "Alinear",
+          "timestampSeconds": 237
+        },
+        {
+          "name": "Isco",
+          "team": "Real Betis",
+          "rationale": "Referente absoluto del equipo en casa frente al Rayo Vallecano y principal candidato a capitán.",
+          "recommendation": "Alinear y posible Capitán",
+          "timestampSeconds": 241
+        },
+        {
+          "name": "Luis Rioja",
+          "team": "Valencia",
+          "rationale": "Baza ofensiva destacada en Mestalla recibiendo a Osasuna para puntuar con regularidad.",
+          "recommendation": "Alinear",
+          "timestampSeconds": 246
+        },
+        {
+          "name": "Pablo Barrios",
+          "team": "Atlético de Madrid",
+          "rationale": "Presencia fija y trabajo constante en la medular rojiblanca en su visita liguera.",
+          "recommendation": "Alinear",
+          "timestampSeconds": 255
+        }
+      ],
+      "notes": [
+        {
+          "text": "El centro del campo concentra las mayores certezas de puntuación estadística para la jornada.",
+          "timestampSeconds": 270
+        }
+      ]
+    },
+    {
+      "id": "delanteros",
+      "title": "Delantera",
+      "subtitle": "Tridentes ofensivos con alta probabilidad de gol",
+      "category": "delanteros",
+      "minBudgetMillions": -1,
+      "maxBudgetMillions": -1,
+      "players": [
+        {
+          "name": "Nico Williams",
+          "team": "Athletic Club",
+          "rationale": "Desequilibrio total por banda y peligro constante encarando a defensas rivales.",
+          "recommendation": "Alinear",
+          "timestampSeconds": 261
+        },
+        {
+          "name": "Mikel Oyarzabal",
+          "team": "Real Sociedad",
+          "rationale": "Líder del ataque txuri-urdin actuando en casa con alta participación goleadora y penaltis.",
+          "recommendation": "Alinear",
+          "timestampSeconds": 262
+        },
+        {
+          "name": "Cucho Hernández",
+          "team": "Real Betis",
+          "rationale": "En racha positiva de cara a puerta tras anotar doblete entre semana en competición europea.",
+          "recommendation": "Alinear",
+          "timestampSeconds": 265
+        }
+      ],
+      "notes": [
+        {
+          "text": "Las plantillas no rotarán en exceso a sus atacantes principales al no haber cruce copero inmediato entre semana.",
+          "timestampSeconds": 116
+        }
+      ]
+    }
+  ]
+}

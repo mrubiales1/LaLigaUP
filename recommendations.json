@@ -1,0 +1,1052 @@
+{
+  "schemaVersion": 1,
+  "type": "recommendations",
+  "video": {
+    "id": "85etIY983ys",
+    "title": "COMPRAS y VENTAS FANTASY para LA LIGA FANTASY 26/27 tras la JORNADA 13",
+    "url": "https://www.youtube.com/watch?v=85etIY983ys",
+    "publishedAt": "2026-11-23T13:59:03+00:00",
+    "updatedAt": "2026-11-26T22:09:42+00:00",
+    "thumbnailUrl": "https://i.ytimg.com/vi/85etIY983ys/hqdefault.jpg"
+  },
+  "generatedAt": "2026-11-28T16:20:47.924Z",
+  "matchday": 13,
+  "summary": "Análisis y recomendaciones de mercado fantasy para LaLiga tras la disputa de la jornada 13. Se dividen las opciones en objetivos prioritarios con alta sobrepuja, jugadores destacados por rangos de presupuesto (Top Compras, Momento Fantasy, Buenas Compras y Compras Me Sirve), gestión de cláusulas en Estrellas Fantasy, oportunidades a valor de mercado, ventas recomendadas o forzosas por sanción/lesión, dudas fantasy y cambios de tendencia para especular.",
+  "sections": [
+    {
+      "id": "objetivos-prioritarios",
+      "title": "Objetivos Prioritarios",
+      "subtitle": "Futbolistas de máximo rendimiento y fuerte revalorización (sobrepuja recomendada de hasta +14M)",
+      "category": "compra_prioritaria",
+      "minBudgetMillions": 0,
+      "maxBudgetMillions": 14,
+      "players": [
+        {
+          "name": "Nico Williams",
+          "team": "Athletic Club",
+          "rationale": "Gran actuación estadística a pesar de la derrota de su equipo, lo que augura una fuerte subida de valor en el mercado.",
+          "recommendation": "Comprar con sobrepuja máxima de +14M",
+          "timestampSeconds": 196
+        },
+        {
+          "name": "Julián Álvarez",
+          "team": "Atlético de Madrid",
+          "rationale": "Brillante con dos asistencias y excelentes puntos, perfilándose como uno de los futbolistas que más crecerá económicamente.",
+          "recommendation": "Comprar con sobrepuja máxima de +14M",
+          "timestampSeconds": 203
+        },
+        {
+          "name": "Pedri",
+          "team": "FC Barcelona",
+          "rationale": "Líder indiscutible de la remontada de su equipo con gran despliegue y puntuación fantasy sobresaliente.",
+          "recommendation": "Comprar con sobrepuja máxima de +14M",
+          "timestampSeconds": 217
+        },
+        {
+          "name": "Y. Zabiri",
+          "team": "Racing de Santander",
+          "rationale": "Superó molestias físicas de gestión de cargas y firmó un doblete de gran impacto económico y de puntos.",
+          "recommendation": "Comprar con sobrepuja máxima de +14M",
+          "timestampSeconds": 222
+        },
+        {
+          "name": "Vinicius Jr.",
+          "team": "Real Madrid",
+          "rationale": "Aunque fue suplente pensando en competición europea, revolucionó los minutos finales generando ocasiones y dinamismo que impulsarán su precio.",
+          "recommendation": "Comprar con sobrepuja máxima de +14M",
+          "timestampSeconds": 231
+        }
+      ],
+      "notes": [
+        {
+          "text": "Se aconseja no sobrepasar los 14 millones de sobrepuja para garantizar rentabilidad económica en ventas posteriores.",
+          "timestampSeconds": 174
+        }
+      ]
+    },
+    {
+      "id": "top-compras",
+      "title": "Top Compras",
+      "subtitle": "Jugadores determinantes con proyección alcista (sobrepuja de hasta +10M)",
+      "category": "compra_alta",
+      "minBudgetMillions": 0,
+      "maxBudgetMillions": 10,
+      "players": [
+        {
+          "name": "Álex Baena",
+          "team": "Atlético de Madrid",
+          "rationale": "Golazo decisivo y papel protagonista en la jornada que disparará el interés en su fichaje.",
+          "recommendation": "Comprar con sobrepuja máxima de +10M",
+          "timestampSeconds": 368
+        },
+        {
+          "name": "Alejandro Grimaldo",
+          "team": "Atlético de Madrid",
+          "rationale": "Anotó desde el punto de penalti y sumó otra actuación sobresaliente en la defensa.",
+          "recommendation": "Comprar con sobrepuja máxima de +10M",
+          "timestampSeconds": 377
+        },
+        {
+          "name": "Dani Olmo",
+          "team": "FC Barcelona",
+          "rationale": "Ganará peso inmediato en liga por las bajas y sanciones en la medular azulgrana.",
+          "recommendation": "Comprar con sobrepuja máxima de +10M",
+          "timestampSeconds": 385
+        },
+        {
+          "name": "Antony",
+          "team": "Real Betis",
+          "rationale": "Marcó en el derbi y revitaliza sensaciones y valor de mercado.",
+          "recommendation": "Comprar con sobrepuja máxima de +10M",
+          "timestampSeconds": 393
+        },
+        {
+          "name": "Isco",
+          "team": "Real Betis",
+          "rationale": "Gran regularidad y capacidad creativa, manteniendo un ritmo de puntuaciones muy alto.",
+          "recommendation": "Comprar con sobrepuja máxima de +10M",
+          "timestampSeconds": 403
+        },
+        {
+          "name": "Marc Bartra",
+          "team": "Real Betis",
+          "rationale": "Firmeza defensiva y tendencia al alza constante en su cotización.",
+          "recommendation": "Comprar con sobrepuja máxima de +10M",
+          "timestampSeconds": 414
+        },
+        {
+          "name": "Jude Bellingham",
+          "team": "Real Madrid",
+          "rationale": "Puntúa con solvencia y genera beneficios económicos fiables tanto de local como visitante.",
+          "recommendation": "Comprar con sobrepuja máxima de +10M",
+          "timestampSeconds": 422
+        },
+        {
+          "name": "Kike Salas",
+          "team": "Sevilla FC",
+          "rationale": "Héroe en el descuento con gol agónico y una racha de rendimiento brutal.",
+          "recommendation": "Comprar con sobrepuja máxima de +10M",
+          "timestampSeconds": 434
+        },
+        {
+          "name": "Pepelu",
+          "team": "Valencia CF",
+          "rationale": "Seguro de vida en puntuaciones fantasy y timón del centro del campo che.",
+          "recommendation": "Comprar con sobrepuja máxima de +10M",
+          "timestampSeconds": 443
+        }
+      ],
+      "notes": [
+        {
+          "text": "Se recomienda mantener el tope de +10M para no comprometer el presupuesto general de la plantilla.",
+          "timestampSeconds": 351
+        }
+      ]
+    },
+    {
+      "id": "estrellas-fantasy",
+      "title": "Estrellas Fantasy",
+      "subtitle": "Estrategia para blindar o acometer cláusulas en las piezas franquicia",
+      "category": "estrellas",
+      "minBudgetMillions": 300,
+      "maxBudgetMillions": 400,
+      "players": [
+        {
+          "name": "Raphinha",
+          "team": "FC Barcelona",
+          "rationale": "Aunque pinchó ligeramente en puntuación, su rol de capitán y su trascendencia ofensiva son incuestionables.",
+          "recommendation": "Proteger en torno a 300M",
+          "timestampSeconds": 590
+        },
+        {
+          "name": "Lamine Yamal",
+          "team": "FC Barcelona",
+          "rationale": "Pese a fallar un penalti, compensó con asistencia; titular indiscutible en liga y pieza clave a largo plazo.",
+          "recommendation": "Blindar entre 300M y 400M",
+          "timestampSeconds": 629
+        },
+        {
+          "name": "Kylian Mbappé",
+          "team": "Real Madrid",
+          "rationale": "Generó y asistió tras el fallo desde los once metros; pilar del ataque blanco que no debe perderse.",
+          "recommendation": "Blindar entre 300M y 400M",
+          "timestampSeconds": 638
+        }
+      ],
+      "notes": [
+        {
+          "text": "No se aconseja quedarse a cero de saldo para proteger a una estrella; conviene retener liquidez para seguir especulando.",
+          "timestampSeconds": 726
+        }
+      ]
+    },
+    {
+      "id": "momento-fantasy",
+      "title": "Momento Fantasy",
+      "subtitle": "Jugadores en racha con gran rendimiento puntual (sobrepuja recomendada de hasta +8M)",
+      "category": "compra_media",
+      "minBudgetMillions": 0,
+      "maxBudgetMillions": 8,
+      "players": [
+        {
+          "name": "Ángel Pérez",
+          "team": "Deportivo Alavés",
+          "rationale": "Gran actuación individual con gol, aunque su próximo partido en el Bernabéu aconseja moderación.",
+          "recommendation": "Pujar hasta +8M",
+          "timestampSeconds": 776
+        },
+        {
+          "name": "Gerard Martín",
+          "team": "FC Barcelona",
+          "rationale": "Aprovecha minutos en el carril defensivo, con puntuaciones interesantes a precio asequible.",
+          "recommendation": "Pujar hasta +8M",
+          "timestampSeconds": 785
+        },
+        {
+          "name": "Marc Roca",
+          "team": "Real Betis",
+          "rationale": "Buen nivel competitivo, condicionado por posibles rotaciones europeas entre semana.",
+          "recommendation": "Pujar hasta +8M",
+          "timestampSeconds": 794
+        },
+        {
+          "name": "Roberto",
+          "team": "RCD Espanyol",
+          "rationale": "Protagonista en el gran momento del conjunto perico aportando goles y subida de precio.",
+          "recommendation": "Pujar hasta +8M",
+          "timestampSeconds": 800
+        },
+        {
+          "name": "Omar El Hilali",
+          "team": "RCD Espanyol",
+          "rationale": "Lateral en dulce con puntuaciones fiables en un equipo en racha positiva.",
+          "recommendation": "Pujar hasta +8M",
+          "timestampSeconds": 804
+        },
+        {
+          "name": "Ante Budimir",
+          "team": "CA Osasuna",
+          "rationale": "Referencia goleadora con calendario favorable para prolongar su racha.",
+          "recommendation": "Pujar hasta +8M",
+          "timestampSeconds": 808
+        },
+        {
+          "name": "Dean Huijsen",
+          "team": "Real Madrid",
+          "rationale": "Buenas prestaciones defensivas, atento a posibles rotaciones puntuales.",
+          "recommendation": "Pujar hasta +8M",
+          "timestampSeconds": 818
+        },
+        {
+          "name": "Mikel Oyarzabal",
+          "team": "Real Sociedad",
+          "rationale": "Vuelve a sumar dobles figuras y juega en casa la próxima fecha.",
+          "recommendation": "Pujar hasta +8M",
+          "timestampSeconds": 826
+        }
+      ],
+      "notes": [
+        {
+          "text": "Evitar sobrepujar por encima de +8M en este escalón para asegurar beneficio con su venta o alineación a corto plazo.",
+          "timestampSeconds": 765
+        }
+      ]
+    },
+    {
+      "id": "buenas-compras",
+      "title": "Buenas Compras",
+      "subtitle": "Futbolistas consolidados con buen valor de reventa (sobrepuja máxima +5M a +6M)",
+      "category": "compra_moderada",
+      "minBudgetMillions": 0,
+      "maxBudgetMillions": 6,
+      "players": [
+        {
+          "name": "Lucas Boyé",
+          "team": "Deportivo Alavés",
+          "rationale": "Recital ofensivo y gol en la victoria de su equipo que relanza su valor fantasy.",
+          "recommendation": "Pujar entre +5M y +6M",
+          "timestampSeconds": 926
+        },
+        {
+          "name": "Giuliano Simeone",
+          "team": "Atlético de Madrid",
+          "rationale": "Intensidad y rendimiento creciente en el once colchonero.",
+          "recommendation": "Pujar entre +5M y +6M",
+          "timestampSeconds": 935
+        },
+        {
+          "name": "Pablo Barrios",
+          "team": "Atlético de Madrid",
+          "rationale": "Indiscutible en el centro del campo y con puntuaciones muy fiables.",
+          "recommendation": "Pujar entre +5M y +6M",
+          "timestampSeconds": 938
+        },
+        {
+          "name": "Marcos Llorente",
+          "team": "Atlético de Madrid",
+          "rationale": "Polivalencia y regularidad tras el desgaste europeo.",
+          "recommendation": "Pujar entre +5M y +6M",
+          "timestampSeconds": 941
+        },
+        {
+          "name": "Dávid Hancko",
+          "team": "Atlético de Madrid",
+          "rationale": "Solidez y jerarquía en la zaga rojiblanca sumando buenas estadísticas.",
+          "recommendation": "Pujar entre +5M y +6M",
+          "timestampSeconds": 944
+        },
+        {
+          "name": "Fede Valverde",
+          "team": "Real Madrid",
+          "rationale": "A pesar de la suplencia por rotación, su valor sigue en aumento constante.",
+          "recommendation": "Pujar entre +5M y +6M",
+          "timestampSeconds": 948
+        },
+        {
+          "name": "Gonçalo Guedes",
+          "team": "Real Sociedad",
+          "rationale": "Amenaza constante en ataque con impacto directo en el juego ofensivo txuri-urdin.",
+          "recommendation": "Pujar entre +5M y +6M",
+          "timestampSeconds": 953
+        }
+      ],
+      "notes": [
+        {
+          "text": "Límite aconsejado de sobrepuja entre 5 y 6 millones sobre valor de mercado.",
+          "timestampSeconds": 892
+        }
+      ]
+    },
+    {
+      "id": "compras-me-sirve",
+      "title": "Compras Me Sirve",
+      "subtitle": "Chollos y complementos útiles para la plantilla (sobrepuja recomendada de +3M a +4M)",
+      "category": "compra_baja",
+      "minBudgetMillions": 3,
+      "maxBudgetMillions": 4,
+      "players": [
+        {
+          "name": "Yuri Berchiche",
+          "team": "Athletic Club",
+          "rationale": "Cumplió defensivamente y mantiene un nivel regular a buen precio.",
+          "recommendation": "Pujar de +3M a +4M",
+          "timestampSeconds": 1057
+        },
+        {
+          "name": "Frenkie de Jong",
+          "team": "FC Barcelona",
+          "rationale": "Pieza polivalente que suma minutos de calidad en el esquema culé.",
+          "recommendation": "Pujar de +3M a +4M",
+          "timestampSeconds": 1062
+        },
+        {
+          "name": "Natan",
+          "team": "Real Betis",
+          "rationale": "Central afianzado con puntos correctos y coste accesible.",
+          "recommendation": "Pujar de +3M a +4M",
+          "timestampSeconds": 1067
+        },
+        {
+          "name": "Ángel Fortuño",
+          "team": "RCD Espanyol",
+          "rationale": "Portero a un nivel fantástico que sostiene al equipo con grandes paradas.",
+          "recommendation": "Pujar de +3M a +4M",
+          "timestampSeconds": 1076
+        },
+        {
+          "name": "Ibrahima Konaté",
+          "team": "Real Madrid",
+          "rationale": "Minutos asegurados y puntuación decente en defensa.",
+          "recommendation": "Pujar de +3M a +4M",
+          "timestampSeconds": 1085
+        },
+        {
+          "name": "Marc Cucurella",
+          "team": "Real Madrid",
+          "rationale": "Curva ascendente en cotización y rendimiento estable.",
+          "recommendation": "Pujar de +3M a +4M",
+          "timestampSeconds": 1090
+        },
+        {
+          "name": "Aurélien Tchouaméni",
+          "team": "Real Madrid",
+          "rationale": "Estabilizado en el centro del campo y fixture accesible ante el Alavés.",
+          "recommendation": "Pujar de +3M a +4M",
+          "timestampSeconds": 1097
+        },
+        {
+          "name": "Carlos Soler",
+          "team": "Real Sociedad",
+          "rationale": "Buen partido en casa a la vista para seguir creciendo en valoración.",
+          "recommendation": "Pujar de +3M a +4M",
+          "timestampSeconds": 1106
+        },
+        {
+          "name": "Luka Sucic",
+          "team": "Real Sociedad",
+          "rationale": "Progresión positiva en minutos y generación ofensiva.",
+          "recommendation": "Pujar de +3M a +4M",
+          "timestampSeconds": 1115
+        },
+        {
+          "name": "Félix Correia",
+          "team": "Sevilla FC",
+          "rationale": "Extremo desequilibrante con racha continua de puntos.",
+          "recommendation": "Pujar de +3M a +4M",
+          "timestampSeconds": 1123
+        },
+        {
+          "name": "Javi Guerra",
+          "team": "Valencia CF",
+          "rationale": "Asistencia decisiva e impacto renovado en el juego valencianista.",
+          "recommendation": "Pujar de +3M a +4M",
+          "timestampSeconds": 1135
+        },
+        {
+          "name": "César Tárrega",
+          "team": "Valencia CF",
+          "rationale": "Monstruo en despejes e imbatibilidad que eleva su cotización.",
+          "recommendation": "Pujar de +3M a +4M",
+          "timestampSeconds": 1138
+        }
+      ],
+      "notes": [
+        {
+          "text": "Si se paga más de 4M por estos futbolistas, el margen de rentabilidad se reduce notablemente.",
+          "timestampSeconds": 1022
+        }
+      ]
+    },
+    {
+      "id": "compras-valor-mercado",
+      "title": "Compras a Valor de Mercado",
+      "subtitle": "Parcheos y fondo de armario con puja mínima (+100k a +600k)",
+      "category": "compra_especulativa",
+      "minBudgetMillions": 0.1,
+      "maxBudgetMillions": 0.6,
+      "players": [
+        {
+          "name": "Antonio Blanco",
+          "team": "Deportivo Alavés",
+          "rationale": "Asistió en la última jornada, pero su próximo partido en el Bernabéu aconseja cautela.",
+          "recommendation": "Comprar a VM o con sobrepuja mínima",
+          "timestampSeconds": 1229
+        },
+        {
+          "name": "Denis Suárez",
+          "team": "Deportivo Alavés",
+          "rationale": "Marcó saliendo desde el banquillo; compra conservadora por dificultad del calendario.",
+          "recommendation": "Comprar a VM",
+          "timestampSeconds": 1241
+        },
+        {
+          "name": "Johnny Cardoso",
+          "team": "Atlético de Madrid",
+          "rationale": "Marcó en su último partido y es útil para Simeone si está sano.",
+          "recommendation": "Comprar a VM",
+          "timestampSeconds": 1248
+        },
+        {
+          "name": "Pablo Durán",
+          "team": "Celta de Vigo",
+          "rationale": "Aportación interesante en minutos de recambio con buena puntuación.",
+          "recommendation": "Comprar a VM",
+          "timestampSeconds": 1262
+        },
+        {
+          "name": "Thomas Lemar",
+          "team": "Elche CF",
+          "rationale": "Regreso a la competición como elemento diferencial para especular a bajo coste.",
+          "recommendation": "Comprar a VM",
+          "timestampSeconds": 1268
+        },
+        {
+          "name": "Tyrhys Dolan",
+          "team": "RCD Espanyol",
+          "rationale": "Participa en la dinámica positiva del conjunto perico.",
+          "recommendation": "Comprar a VM",
+          "timestampSeconds": 1275
+        },
+        {
+          "name": "Pol Lozano",
+          "team": "RCD Espanyol",
+          "rationale": "Minutos regulares en la medular perica a precio irrisorio.",
+          "recommendation": "Comprar a VM",
+          "timestampSeconds": 1279
+        },
+        {
+          "name": "Antoniu Roca / A. Santiago",
+          "team": "RCD Espanyol",
+          "rationale": "Fondo de armario en racha de equipo favorable.",
+          "recommendation": "Comprar a VM",
+          "timestampSeconds": 1281
+        },
+        {
+          "name": "Quilindschy Hartman",
+          "team": "RCD Espanyol",
+          "rationale": "Lateral con buenas puntuaciones en los últimos encuentros.",
+          "recommendation": "Comprar a VM",
+          "timestampSeconds": 1284
+        },
+        {
+          "name": "Diego Murillo",
+          "team": "Málaga CF",
+          "rationale": "Fue titular y rindió muy bien; chollo defensivo para especular.",
+          "recommendation": "Comprar a VM",
+          "timestampSeconds": 1288
+        },
+        {
+          "name": "Aimar Oroz",
+          "team": "CA Osasuna",
+          "rationale": "Recuperado de lesión y disponible para volver a generar juego y valor.",
+          "recommendation": "Comprar a VM",
+          "timestampSeconds": 1302
+        },
+        {
+          "name": "Moi Gómez",
+          "team": "CA Osasuna",
+          "rationale": "Partidazo y pieza indispensable en el esquema de Vicente Moreno.",
+          "recommendation": "Comprar a VM",
+          "timestampSeconds": 1308
+        },
+        {
+          "name": "Valentin Rosier",
+          "team": "CA Osasuna",
+          "rationale": "Asistencia y gran despliegue en banda derecha.",
+          "recommendation": "Comprar a VM",
+          "timestampSeconds": 1316
+        },
+        {
+          "name": "Flavien Boyomo",
+          "team": "CA Osasuna",
+          "rationale": "Autoridad defensiva y muchos despejes puntuando bien.",
+          "recommendation": "Comprar a VM",
+          "timestampSeconds": 1319
+        },
+        {
+          "name": "Rubén García",
+          "team": "CA Osasuna",
+          "rationale": "Aporta calidad y golpeo a balón parado de forma continuada.",
+          "recommendation": "Comprar a VM",
+          "timestampSeconds": 1321
+        },
+        {
+          "name": "Sergio Canales",
+          "team": "Racing de Santander",
+          "rationale": "Marcó en El Sardinero y mantiene galones absolutos.",
+          "recommendation": "Comprar a VM",
+          "timestampSeconds": 1324
+        },
+        {
+          "name": "Iker Luque",
+          "team": "Racing de Santander",
+          "rationale": "Asistencia saliendo desde el banquillo; chollo barato para completar plantilla.",
+          "recommendation": "Comprar a VM",
+          "timestampSeconds": 1335
+        },
+        {
+          "name": "Jorge de Frutos",
+          "team": "Rayo Vallecano",
+          "rationale": "Peligro constante y ocasiones claras a pesar de toparse con el guardameta rival.",
+          "recommendation": "Comprar a VM",
+          "timestampSeconds": 1341
+        },
+        {
+          "name": "Unai López",
+          "team": "Rayo Vallecano",
+          "rationale": "Rendimiento regular en el centro del campo rayista.",
+          "recommendation": "Comprar a VM",
+          "timestampSeconds": 1356
+        },
+        {
+          "name": "Bernardo Silva",
+          "team": "Real Madrid",
+          "rationale": "Alineable y con ligera subida económica pese a rotaciones.",
+          "recommendation": "Comprar a VM",
+          "timestampSeconds": 1365
+        },
+        {
+          "name": "Sergio Gómez",
+          "team": "Real Sociedad",
+          "rationale": "Dio la asistencia de la victoria txuri-urdin y cotiza al alza.",
+          "recommendation": "Comprar a VM",
+          "timestampSeconds": 1370
+        },
+        {
+          "name": "Gorrotxategi",
+          "team": "Real Sociedad",
+          "rationale": "Minutos ganados y aportación correcta en la rotación.",
+          "recommendation": "Comprar a VM",
+          "timestampSeconds": 1376
+        },
+        {
+          "name": "Gabriel Suazo",
+          "team": "Sevilla FC",
+          "rationale": "Sorprendente racha de buenas puntuaciones en el carril izquierdo.",
+          "recommendation": "Comprar a VM",
+          "timestampSeconds": 1378
+        },
+        {
+          "name": "Andrés Castrín",
+          "team": "Sevilla FC",
+          "rationale": "Se afianza en el eje de la zaga sevillista por delante de otros compañeros.",
+          "recommendation": "Comprar a VM",
+          "timestampSeconds": 1384
+        },
+        {
+          "name": "Copete",
+          "team": "Valencia CF",
+          "rationale": "Titular con gol y portería a cero; chollo inmediato para especular.",
+          "recommendation": "Comprar a VM",
+          "timestampSeconds": 1388
+        },
+        {
+          "name": "Luis Rioja",
+          "team": "Valencia CF",
+          "rationale": "Hombre de confianza en bandas y puntuación aseada.",
+          "recommendation": "Comprar a VM",
+          "timestampSeconds": 1394
+        },
+        {
+          "name": "Tajon Buchanan",
+          "team": "Villarreal CF",
+          "rationale": "Anotó en Montjuïc y reclama la titularidad en el submarino.",
+          "recommendation": "Comprar a VM",
+          "timestampSeconds": 1400
+        },
+        {
+          "name": "Tani Oluwaseyi",
+          "team": "Villarreal CF",
+          "rationale": "Gol al Barcelona y gran opción económica para especular.",
+          "recommendation": "Comprar a VM",
+          "timestampSeconds": 1404
+        }
+      ],
+      "notes": [
+        {
+          "text": "No conviene pagar sobrepujas significativas por estos nombres; su objetivo es engrosar plantilla o sacar plusvalías leves.",
+          "timestampSeconds": 1184
+        }
+      ]
+    },
+    {
+      "id": "ventas-fantasy",
+      "title": "Ventas Obligatorias",
+      "subtitle": "Jugadores a liquidar de inmediato por sanción, pérdida de rol o fuerte desplome",
+      "category": "venta",
+      "minBudgetMillions": -1,
+      "maxBudgetMillions": -1,
+      "players": [
+        {
+          "name": "Koski",
+          "team": "Deportivo Alavés",
+          "rationale": "Puntuación muy baja y visita al Santiago Bernabéu en el horizonte.",
+          "recommendation": "Venta obligatoria",
+          "timestampSeconds": 1484
+        },
+        {
+          "name": "Nahuel Tenaglia",
+          "team": "Deportivo Alavés",
+          "rationale": "Mal rendimiento reciente y partido de máxima exigencia.",
+          "recommendation": "Venta",
+          "timestampSeconds": 1487
+        },
+        {
+          "name": "Pablo Ibáñez",
+          "team": "Deportivo Alavés",
+          "rationale": "Pérdida de puntos y calendario adverso inmediato.",
+          "recommendation": "Venta",
+          "timestampSeconds": 1492
+        },
+        {
+          "name": "Robert Navarro",
+          "team": "Athletic Club",
+          "rationale": "No consolida titularidad ni puntuaciones acordes a su valor.",
+          "recommendation": "Venta",
+          "timestampSeconds": 1496
+        },
+        {
+          "name": "Fermín López",
+          "team": "FC Barcelona",
+          "rationale": "Expulsión directa con riesgo de sanción de varios partidos por menosprecio arbitral; venta más obligatoria de la semana.",
+          "recommendation": "Venta urgente e indiscutible",
+          "timestampSeconds": 1505
+        },
+        {
+          "name": "Marc Bernal",
+          "team": "FC Barcelona",
+          "rationale": "Sin protagonismo tras el último tropiezo culé.",
+          "recommendation": "Venta",
+          "timestampSeconds": 1557
+        },
+        {
+          "name": "Karim Adeyemi",
+          "team": "FC Barcelona",
+          "rationale": "Rendimiento insuficiente y bajada de valor asegurada.",
+          "recommendation": "Venta",
+          "timestampSeconds": 1560
+        },
+        {
+          "name": "Anthony Gordon",
+          "team": "FC Barcelona",
+          "rationale": "Pinchazo fantasy y minutos en entredicho.",
+          "recommendation": "Venta",
+          "timestampSeconds": 1565
+        },
+        {
+          "name": "Troy Parrott",
+          "team": "Real Betis",
+          "rationale": "Suplente claro en el derbi sevillano por detrás de otras opciones.",
+          "recommendation": "Venta",
+          "timestampSeconds": 1568
+        },
+        {
+          "name": "Ilaix Moriba",
+          "team": "Celta de Vigo",
+          "rationale": "Pérdida de impacto y puntuaciones mediocres.",
+          "recommendation": "Venta",
+          "timestampSeconds": 1579
+        },
+        {
+          "name": "Marcos Alonso",
+          "team": "Celta de Vigo",
+          "rationale": "Caída de nivel defensivo del equipo y valor en retroceso.",
+          "recommendation": "Venta",
+          "timestampSeconds": 1583
+        },
+        {
+          "name": "Yoel Lago",
+          "team": "Celta de Vigo",
+          "rationale": "Sancionado y sin garantías en el once.",
+          "recommendation": "Venta",
+          "timestampSeconds": 1586
+        },
+        {
+          "name": "Pierre-Emerick Aubameyang",
+          "team": "RC Deportivo",
+          "rationale": "Pobre rendimiento y bajada de precio tras caer ante el Alavés.",
+          "recommendation": "Venta",
+          "timestampSeconds": 1590
+        },
+        {
+          "name": "Yeremay Hernández",
+          "team": "RC Deportivo",
+          "rationale": "Desplome de cotización tras mala jornada del Dépor.",
+          "recommendation": "Venta",
+          "timestampSeconds": 1595
+        },
+        {
+          "name": "Mario Soriano",
+          "team": "RC Deportivo",
+          "rationale": "Tendencia negativa de precio ante la visita del Barcelona.",
+          "recommendation": "Venta",
+          "timestampSeconds": 1598
+        },
+        {
+          "name": "José María Giménez",
+          "team": "RC Deportivo",
+          "rationale": "Bajada de valor y duelo muy complejo ante el Barça.",
+          "recommendation": "Venta",
+          "timestampSeconds": 1602
+        },
+        {
+          "name": "Javi Hernández",
+          "team": "RCD Espanyol",
+          "rationale": "Sin minutos en el esquema perico.",
+          "recommendation": "Venta",
+          "timestampSeconds": 1610
+        },
+        {
+          "name": "Edu Expósito",
+          "team": "RCD Espanyol",
+          "rationale": "Incertidumbre física total y pérdida de valor.",
+          "recommendation": "Venta",
+          "timestampSeconds": 1617
+        },
+        {
+          "name": "Bryan Zaragoza",
+          "team": "RCD Espanyol",
+          "rationale": "Puntuaciones en caída y rol secundario.",
+          "recommendation": "Venta",
+          "timestampSeconds": 1621
+        },
+        {
+          "name": "Djené Dakonam",
+          "team": "Getafe CF",
+          "rationale": "Sancionado y con puntuaciones negativas muy perjudiciales.",
+          "recommendation": "Venta",
+          "timestampSeconds": 1628
+        },
+        {
+          "name": "Dani Carvajal",
+          "team": "Getafe CF",
+          "rationale": "Lesionado y perdiendo valor constantemente.",
+          "recommendation": "Venta",
+          "timestampSeconds": 1630
+        },
+        {
+          "name": "Zaid Romero",
+          "team": "Getafe CF",
+          "rationale": "Malas puntuaciones colectivas en la zaga azulona.",
+          "recommendation": "Venta",
+          "timestampSeconds": 1632
+        },
+        {
+          "name": "Martín Satriano",
+          "team": "Getafe CF",
+          "rationale": "Inoperancia goleadora y caída de valor continuada.",
+          "recommendation": "Venta",
+          "timestampSeconds": 1634
+        },
+        {
+          "name": "Ramón Terrats",
+          "team": "Getafe CF",
+          "rationale": "Rendimiento deficiente en un Getafe en bache.",
+          "recommendation": "Venta",
+          "timestampSeconds": 1638
+        },
+        {
+          "name": "Alejandro Catena",
+          "team": "CA Osasuna",
+          "rationale": "Expulsado por doble amarilla; se perderá la próxima jornada.",
+          "recommendation": "Venta",
+          "timestampSeconds": 1641
+        },
+        {
+          "name": "Sergio Camello",
+          "team": "Rayo Vallecano",
+          "rationale": "Una de las caídas más acusadas de precio tras la derrota en Vallecas.",
+          "recommendation": "Venta",
+          "timestampSeconds": 1647
+        },
+        {
+          "name": "Ousmane Diomande",
+          "team": "Real Madrid",
+          "rationale": "En caída libre de mercado; los managers están deshaciéndose de él de forma masiva.",
+          "recommendation": "Venta",
+          "timestampSeconds": 1653
+        },
+        {
+          "name": "Yangel Herrera",
+          "team": "Real Sociedad",
+          "rationale": "Nueva lesión muscular que le aparta de la competición.",
+          "recommendation": "Venta",
+          "timestampSeconds": 1670
+        },
+        {
+          "name": "Lucien Agoumé",
+          "team": "Sevilla FC",
+          "rationale": "Techo de valoración alcanzado y salida complicada ante la Real Sociedad.",
+          "recommendation": "Venta",
+          "timestampSeconds": 1672
+        },
+        {
+          "name": "Mayol",
+          "team": "Valencia CF",
+          "rationale": "Pérdida de titularidad en favor de los veteranos de Aguirre.",
+          "recommendation": "Venta",
+          "timestampSeconds": 1683
+        },
+        {
+          "name": "Georges Mikautadze",
+          "team": "Villarreal CF",
+          "rationale": "Aportación discreta y pérdida continuada de valor.",
+          "recommendation": "Venta",
+          "timestampSeconds": 1689
+        }
+      ],
+      "notes": [
+        {
+          "text": "Vender a Fermín antes de que comience el desplome de su cotización por la sanción.",
+          "timestampSeconds": 1541
+        }
+      ]
+    },
+    {
+      "id": "dudas-fantasy",
+      "title": "Dudas Fantasy",
+      "subtitle": "Futbolistas en situación ambigua; mantener por calendario o vender si hay alternativa",
+      "category": "dudas",
+      "minBudgetMillions": -1,
+      "maxBudgetMillions": -1,
+      "players": [
+        {
+          "name": "Álex Berenguer",
+          "team": "Athletic Club",
+          "rationale": "Frenazo en seco tras su gran jornada anterior, aunque su próximo duelo ante el Málaga invita a aguantar si no te pagan cláusula.",
+          "recommendation": "Mantener por calendario o vender si alcanzan cláusula",
+          "timestampSeconds": 1756
+        },
+        {
+          "name": "Aymeric Laporte",
+          "team": "Athletic Club",
+          "rationale": "Pinchazo puntual; se puede tener paciencia por rival propicio la próxima semana.",
+          "recommendation": "Mantener con paciencia",
+          "timestampSeconds": 1776
+        },
+        {
+          "name": "Kang-In Lee",
+          "team": "Atlético de Madrid",
+          "rationale": "Rotó y bajará de precio esta semana; no es recomendable para especular ahora mismo.",
+          "recommendation": "Vender o evitar comprar por caída de precio",
+          "timestampSeconds": 1798
+        },
+        {
+          "name": "João Cancelo",
+          "team": "FC Barcelona",
+          "rationale": "Pérdida de valor continuada, solo mantener si eres fan del Barça.",
+          "recommendation": "Duda / Vender preferiblemente",
+          "timestampSeconds": 1815
+        },
+        {
+          "name": "Andreas Christensen",
+          "team": "FC Barcelona",
+          "rationale": "Muy barato pero con estado físico en interrogante permanente.",
+          "recommendation": "Mantener por bajo coste o prescindir si necesitas hueco",
+          "timestampSeconds": 1818
+        },
+        {
+          "name": "Pau Cubarsí",
+          "team": "FC Barcelona",
+          "rationale": "Dudas sobre si mantendrá racha por la dificultad de los próximos partidos.",
+          "recommendation": "Duda / No sobrepujar",
+          "timestampSeconds": 1835
+        },
+        {
+          "name": "Pablo Fornals",
+          "team": "Real Betis",
+          "rationale": "Riesgo de rotación europea entre semana y previsible bajada de precio.",
+          "recommendation": "Valorar venta para hacer caja",
+          "timestampSeconds": 1856
+        },
+        {
+          "name": "Ez Abde",
+          "team": "Real Betis",
+          "rationale": "Se estabilizará en el mercado sin gran crecimiento a la vista.",
+          "recommendation": "Mantener si encaja en once, no sobrepujar",
+          "timestampSeconds": 1872
+        },
+        {
+          "name": "Dani Ceballos",
+          "team": "Real Betis",
+          "rationale": "Molestias físicas y valor bajo; aguantar solo si no estorba.",
+          "recommendation": "Mantener por bajo coste o vender",
+          "timestampSeconds": 1887
+        },
+        {
+          "name": "Bil Nsongo",
+          "team": "RC Deportivo",
+          "rationale": "Fue suplente pero su equipo funciona mejor con dos delanteros; paciencia si lo tienes protegido.",
+          "recommendation": "Mantener si está protegido, vender si no",
+          "timestampSeconds": 1895
+        },
+        {
+          "name": "Fer Niño",
+          "team": "Elche CF",
+          "rationale": "Recibe al Atlético de Madrid en la próxima fecha, lo que frenará su valor.",
+          "recommendation": "Duda / Prescindible a corto plazo",
+          "timestampSeconds": 1909
+        },
+        {
+          "name": "Raúl Moro",
+          "team": "CA Osasuna",
+          "rationale": "Decepcionante puntuación pero coste muy bajo y buen calendario.",
+          "recommendation": "Mantener por precio y calendario",
+          "timestampSeconds": 1920
+        },
+        {
+          "name": "Iñigo Vicente",
+          "team": "Racing de Santander",
+          "rationale": "Mucha calidad sin reflejo en goles/asistencias; merece la pena mantenerlo en plantilla.",
+          "recommendation": "Mantener",
+          "timestampSeconds": 1940
+        },
+        {
+          "name": "Pedro Díaz",
+          "team": "Rayo Vallecano",
+          "rationale": "Muy barato con opciones de recuperar titularidad próximamente.",
+          "recommendation": "Mantener por precio mínimo",
+          "timestampSeconds": 1958
+        },
+        {
+          "name": "Arda Güler",
+          "team": "Real Madrid",
+          "rationale": "Empieza a estabilizarse; candidato a mejor medio fantasy del curso, blindar en 180M-200M si decides quedártelo.",
+          "recommendation": "Blindar a largo plazo o vender para mover el dinero",
+          "timestampSeconds": 1968
+        },
+        {
+          "name": "Carlos Espí",
+          "team": "Real Madrid",
+          "rationale": "Poca trascendencia fantasy a largo plazo pese a minutos puntuales.",
+          "recommendation": "Comprar solo a VM para especular o no pujar",
+          "timestampSeconds": 2009
+        },
+        {
+          "name": "Orri Óskarsson",
+          "team": "Real Sociedad",
+          "rationale": "Falló un gol clamoroso pero su bajo coste aconseja mantener paciencia.",
+          "recommendation": "Mantener por calendario y bajo coste",
+          "timestampSeconds": 2021
+        },
+        {
+          "name": "Jon Martín",
+          "team": "Real Sociedad",
+          "rationale": "Las rotaciones de centrales dificultan su continuidad en el once.",
+          "recommendation": "Venta comprensible si necesitas liquidez",
+          "timestampSeconds": 2037
+        },
+        {
+          "name": "Seko Fofana",
+          "team": "Sevilla FC",
+          "rationale": "Valor estancado y duelo difícil ante la Real Sociedad.",
+          "recommendation": "Venta viable para reinvertir",
+          "timestampSeconds": 2050
+        },
+        {
+          "name": "Arnau Martínez",
+          "team": "Valencia CF",
+          "rationale": "Con el regreso de Gayà puede perder el puesto en el once.",
+          "recommendation": "No invertir / Vender para evitar pérdidas",
+          "timestampSeconds": 2062
+        }
+      ],
+      "notes": [
+        {
+          "text": "Muchos de estos jugadores tienen precio bajo; no urgir venta si sirven de parche o el calendario próximo es accesible.",
+          "timestampSeconds": 1728
+        }
+      ]
+    },
+    {
+      "id": "cambios-de-tendencia",
+      "title": "Cambios de Tendencia",
+      "subtitle": "Valores a la baja que apuntan a rebote inminente para especular",
+      "category": "cambio_tendencia",
+      "minBudgetMillions": -1,
+      "maxBudgetMillions": -1,
+      "players": [
+        {
+          "name": "Cucho Hernández",
+          "team": "Real Betis",
+          "rationale": "Reapareció en convocatoria y su precio ha tocado suelo; con minutos en Champions o ante el Rayo empezará a dispararse económicamente.",
+          "recommendation": "Fichar a valor de mercado para especular antes de la subida",
+          "timestampSeconds": 2125
+        },
+        {
+          "name": "Alberto Moleiro",
+          "team": "Villarreal CF",
+          "rationale": "Asistió ante el Barcelona tras semanas de fuerte devaluación; momento ideal para comprar en mínimos de cotización esperando el rebote.",
+          "recommendation": "Fichar ahora aprovechando su precio deprimido",
+          "timestampSeconds": 2166
+        }
+      ],
+      "notes": [
+        {
+          "text": "Operaciones con ratio riesgo/beneficio muy favorable: si suben se gana dinero y si no, la pérdida es mínima.",
+          "timestampSeconds": 2154
+        }
+      ]
+    }
+  ]
+}
